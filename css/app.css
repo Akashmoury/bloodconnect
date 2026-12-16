@@ -1,0 +1,236 @@
+/* ============================================================
+   BloodConnect – Extended Stylesheet (PHP/MySQL Version)
+   Extends the base style.css with new components
+   ============================================================ */
+
+/* Import base styles */
+@import url('style.css');
+
+/* ---- Buttons (extra variants) ---- */
+.btn-primary-sm {
+  display: inline-flex; align-items: center; gap: 0.3rem;
+  padding: 0.45rem 1rem; border-radius: 999px; font-size: 0.85rem;
+  font-weight: 600; background: linear-gradient(135deg,#ef4444,#b91c1c);
+  color: #fff; border: none; cursor: pointer;
+}
+.btn-outline-sm {
+  display: inline-flex; align-items: center; gap: 0.3rem;
+  padding: 0.45rem 1rem; border-radius: 999px; font-size: 0.85rem;
+  font-weight: 500; border: 1.5px solid #b91c1c; color: #b91c1c;
+  background: transparent; cursor: pointer;
+}
+.btn-outline-dark {
+  display: inline-flex; align-items: center; gap: 0.35rem;
+  padding: 0.75rem 1.4rem; border-radius: 999px; font-size: 0.95rem;
+  font-weight: 500; border: 1.5px solid #374151; color: #1f2933;
+  background: transparent; cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.btn-outline-danger {
+  display: inline-flex; align-items: center; gap: 0.35rem;
+  padding: 0.75rem 1.4rem; border-radius: 999px; font-size: 0.95rem;
+  font-weight: 500; border: 1.5px solid #dc2626; color: #dc2626;
+  background: transparent; cursor: pointer;
+}
+.btn-sm-link { color: #b91c1c; font-size: 0.85rem; text-decoration: underline; cursor: pointer; }
+
+/* ---- Flash Messages ---- */
+.flash-message {
+  padding: 0.75rem 0; font-size: 0.92rem; position: sticky; top: 60px; z-index: 40;
+}
+.flash-message .container {
+  display: flex; align-items: center; gap: 0.6rem; padding: 0.65rem 1.2rem;
+  border-radius: 0.75rem;
+}
+.flash-success .container { background: #dcfce7; color: #15803d; }
+.flash-danger  .container { background: #fee2e2; color: #dc2626; }
+.flash-info    .container { background: #dbeafe; color: #1d4ed8; }
+.flash-close { margin-left:auto; background:none; border:none; cursor:pointer; font-size:1rem; color:inherit; }
+
+/* ---- Alerts (inline) ---- */
+.alert { padding: 0.85rem 1rem; border-radius: 0.75rem; margin-bottom: 1rem; font-size: 0.9rem; }
+.alert p { margin: 0.15rem 0; }
+.alert-danger { background: #fee2e2; color: #dc2626; border-left: 4px solid #dc2626; }
+.alert-success { background: #dcfce7; color: #15803d; border-left: 4px solid #16a34a; }
+.alert-inline {
+  display: flex; align-items: center; gap: 0.5rem;
+  padding: 0.6rem 0.9rem; border-radius: 0.6rem; font-size: 0.88rem;
+}
+.alert-inline.alert-danger { background:#fee2e2; color:#dc2626; }
+.alert-inline.alert-warning { background:#fef9c3; color:#854d0e; }
+.alert-inline.alert-info    { background:#dbeafe; color:#1d4ed8; }
+
+/* ---- Live Inventory Bar ---- */
+.inventory-bar {
+  background: linear-gradient(135deg, #1f2933, #111827);
+  color: #e5e7eb; padding: 0.7rem 0; overflow-x: auto;
+}
+.inventory-bar .container {
+  display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;
+}
+.inv-label { font-weight: 700; color: #f87171; white-space: nowrap; font-size: 0.9rem; }
+.inv-item {
+  display: flex; flex-direction: column; align-items: center;
+  padding: 0.3rem 0.65rem; border-radius: 0.5rem;
+  background: rgba(255,255,255,0.07); min-width: 54px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+.inv-item.inv-low { border-color: #ef4444; background: rgba(239,68,68,0.12); }
+.inv-group { font-weight: 700; font-size: 0.85rem; color: #fca5a5; }
+.inv-units { font-size: 0.75rem; color: #9ca3af; }
+
+/* ---- Tech Badges ---- */
+.tech-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
+.badge {
+  display: inline-flex; align-items: center; gap: 0.3rem;
+  padding: 0.3rem 0.7rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600;
+  background: #fee2e2; color: #b91c1c; border: 1px solid #fecaca;
+}
+
+/* ---- Dashboard ---- */
+.dashboard-header {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2rem;
+}
+.dash-title { font-size: 1.75rem; color: #b91c1c; margin: 0; }
+.dash-subtitle { color: #6b7280; margin: 0.25rem 0 0; font-size: 0.95rem; }
+.dash-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+
+/* Stat card colors */
+.stat-red    { border-top: 3px solid #dc2626; }
+.stat-blue   { border-top: 3px solid #2563eb; }
+.stat-green  { border-top: 3px solid #16a34a; }
+.stat-orange { border-top: 3px solid #f59e0b; }
+.stat-icon   { font-size: 1.75rem; margin-bottom: 0.5rem; }
+.stat-badge  { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; font-size: 0.75rem; margin-top: 0.3rem; }
+.badge-warn  { background: #fef9c3; color: #854d0e; }
+
+/* Admin Nav Cards */
+.admin-nav-card {
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 1.1rem 1.25rem; font-weight: 600; color: #1f2933;
+  transition: all 0.18s; cursor: pointer; position: relative;
+  text-decoration: none;
+}
+.admin-nav-card:hover { color: #b91c1c; transform: translateY(-2px); }
+.admin-nav-card i { font-size: 1.3rem; color: #ef4444; }
+.nav-badge {
+  position: absolute; top: 0.5rem; right: 0.75rem;
+  background: #ef4444; color: #fff; border-radius: 999px;
+  padding: 0.1rem 0.45rem; font-size: 0.72rem; font-weight: 700;
+}
+.nav-badge-danger { background: #dc2626; }
+
+/* ---- Tables ---- */
+.data-table {
+  width: 100%; border-collapse: collapse; font-size: 0.88rem;
+}
+.data-table th {
+  background: #fee2e2; color: #b91c1c; font-weight: 600;
+  padding: 0.65rem 0.85rem; text-align: left; white-space: nowrap;
+  border-bottom: 2px solid #fecaca;
+}
+.data-table td {
+  padding: 0.6rem 0.85rem; border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+.data-table tr:hover td { background: #fef2f2; }
+
+/* ---- Status / Urgency Badges ---- */
+.status-badge, .urgency-badge {
+  display: inline-block; padding: 0.2rem 0.6rem;
+  border-radius: 999px; font-size: 0.75rem; font-weight: 600;
+}
+.status-pending   { background:#fef9c3; color:#854d0e; }
+.status-fulfilled { background:#dcfce7; color:#15803d; }
+.status-cancelled { background:#fee2e2; color:#dc2626; }
+.urgency-normal   { background:#f0fdf4; color:#15803d; }
+.urgency-urgent   { background:#fef9c3; color:#854d0e; }
+.urgency-critical { background:#fee2e2; color:#dc2626; }
+
+/* ---- Search Form Inline ---- */
+.search-form-inline {
+  display: flex; gap: 1rem; align-items: flex-end; flex-wrap: wrap;
+}
+.search-form-inline .form-group { flex: 1; min-width: 160px; margin: 0; }
+.search-panel { padding: 1.5rem; }
+
+/* ---- Empty State ---- */
+.empty-state { text-align: center; padding: 3rem 2rem; }
+.empty-state i { font-size: 3rem; color: #d1d5db; display: block; margin-bottom: 1rem; }
+
+/* ---- Result card unavailable ---- */
+.result-unavailable { opacity: 0.65; }
+
+/* ---- Inventory Cards ---- */
+.inv-card { text-align: center; padding: 1.5rem; }
+.inv-blood-group { font-size: 2rem; font-weight: 800; color: #b91c1c; }
+.inv-units { font-size: 2.5rem; font-weight: 700; line-height: 1.1; }
+.inv-label-text { font-size: 0.8rem; color: #6b7280; margin-bottom: 0.4rem; }
+.inv-reserved span { font-size: 0.8rem; color: #9ca3af; }
+.inv-level-bar { height: 6px; background: #e5e7eb; border-radius: 999px; margin: 0.6rem 0; overflow: hidden; }
+.inv-level-fill { height: 100%; background: linear-gradient(90deg,#ef4444,#b91c1c); border-radius: 999px; transition: width 0.6s ease; }
+.inv-status-badge { font-size: 0.78rem; font-weight: 600; }
+.inv-high .inv-blood-group, .inv-high .inv-units { color: #15803d; }
+.inv-high .inv-level-fill { background: linear-gradient(90deg,#4ade80,#16a34a); }
+.inv-medium .inv-blood-group, .inv-medium .inv-units { color: #d97706; }
+.inv-medium .inv-level-fill { background: linear-gradient(90deg,#fbbf24,#d97706); }
+.inv-low { border-color: rgba(239,68,68,0.5) !important; }
+
+/* ---- Compatibility Table ---- */
+.compat-table { width:100%; border-collapse:collapse; font-size:0.9rem; }
+.compat-table th { background:#fee2e2; color:#b91c1c; padding:0.7rem 1rem; text-align:left; }
+.compat-table td { padding:0.6rem 1rem; border-bottom:1px solid #f1f5f9; }
+.compat-table tr:hover td { background:#fef2f2; }
+
+/* ---- Profile Table ---- */
+.profile-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.profile-table th { width: 38%; font-weight: 600; color: #6b7280; padding: 0.55rem 0; text-align: left; }
+.profile-table td { padding: 0.55rem 0; border-bottom: 1px solid #f1f5f9; }
+
+/* ---- Eligibility Styles ---- */
+.eligibility-box { margin-top: 0.5rem; }
+.eligibility-list { list-style: none; padding: 0; margin: 0.75rem 0 0; }
+.eligibility-list li { padding: 0.3rem 0; display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; }
+.eligibility-list i { color: #16a34a; }
+.eligibility-note {
+  padding: 0.65rem 0.9rem; border-radius: 0.65rem; font-size: 0.88rem;
+  font-weight: 500; margin-bottom: 1rem;
+}
+.eligible     { background: #dcfce7; color: #15803d; }
+.not-eligible { background: #fee2e2; color: #dc2626; }
+
+/* ---- Grid helpers ---- */
+.grid-2-sm {
+  display: grid; grid-template-columns: repeat(2,1fr); gap: 1rem;
+}
+.grid-3-sm {
+  display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem;
+}
+@media (max-width: 600px) {
+  .grid-2-sm, .grid-3-sm { grid-template-columns: 1fr; }
+}
+
+/* ---- Req asterisk ---- */
+.req { color: #dc2626; }
+
+/* ---- Password Toggle ---- */
+.input-group { position: relative; display: flex; }
+.input-group input { flex: 1; border-radius: 0.7rem 0 0 0.7rem !important; }
+.toggle-pw {
+  padding: 0 0.85rem; border: 1px solid #d1d5db; border-left: none;
+  border-radius: 0 0.7rem 0.7rem 0; background: #f9fafb; cursor: pointer;
+  color: #6b7280; transition: color 0.2s;
+}
+.toggle-pw:hover { color: #b91c1c; }
+
+/* ---- Demo credentials box ---- */
+.demo-credentials {
+  margin-top: 1.5rem; padding: 0.85rem 1rem; background: #f8fafc;
+  border-radius: 0.75rem; border: 1px dashed #d1d5db; font-size: 0.82rem;
+  color: #6b7280;
+}
+.demo-credentials code { background: #fee2e2; color: #b91c1c; padding: 0.1rem 0.3rem; border-radius: 0.3rem; }
+
+/* ---- Modules overview cards on home ---- */
+.card .btn { margin-top: 0.75rem; width: 100%; }
